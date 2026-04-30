@@ -1,0 +1,7 @@
+{
+  "dependencies": ["langchain_openai","./"],
+  "graphs": {
+   "agent_rag_bdcc": "./app.py:app"
+  },
+  "env": "./.env"
+}
